@@ -16,12 +16,9 @@
 
 Chrome の別のタブから音が流れると、あらかじめ指定したタブの音量だけが自動で下がります。指定していないタブの音がすべて止まると、元の音量に滑らかに戻ります。
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 540px)" srcset="docs/popup.png">
-    <img src="docs/controls.png" width="792" alt="登録したラジオサイトの音量を通常の 10% に下げているときの Tab Duck のポップアップ">
-  </picture>
-</p>
+<p align="center">🔊 Sound on · 24 seconds</p>
+
+https://github.com/user-attachments/assets/5018bed3-9b0e-40c6-a3d8-03bf21aad6ea
 
 ## インストール
 
@@ -32,6 +29,13 @@ Chrome の別のタブから音が流れると、あらかじめ指定したタ�
 ## 使い方
 
 音量を下げたいタブを開き、ツールバーのアヒルをクリックします。次のどちらか、または両方を選びます。
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 540px)" srcset="docs/popup.png">
+    <img src="docs/controls.png" width="792" alt="登録したラジオサイトの音量を通常の 10% に下げているときの Tab Duck のポップアップ">
+  </picture>
+</p>
 
 - **Duck this tab** でタブ全体を指定します。ページを移動しても有効で、タブを閉じるか Chrome を再起動すると解除されます。
 - **Always duck this site** は、そのサイトへのアクセスを許可すると、再起動後も対応プレーヤーに自動適用されます。スキーム・ホスト・ポートがすべて一致するページが対象です。
