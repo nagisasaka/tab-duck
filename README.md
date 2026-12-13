@@ -16,12 +16,9 @@ English | [日本語](README.ja.md)
 
 Tab Duck turns down the Chrome tabs you choose whenever a tab outside your selection plays audio. Once all other tabs are quiet, the selected tabs fade back to their original volume.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 540px)" srcset="docs/popup.png">
-    <img src="docs/controls.png" width="792" alt="Tab Duck popup controls with a saved radio site playing at 10% of its usual volume">
-  </picture>
-</p>
+<p align="center">🔊 Sound on · 24 seconds</p>
+
+https://github.com/user-attachments/assets/31c32ba5-5313-4888-a3b7-17a2e0200d2f
 
 ## Install
 
@@ -32,6 +29,13 @@ Tab Duck turns down the Chrome tabs you choose whenever a tab outside your selec
 ## How it works
 
 Open a tab you want to turn down, click the duck in the toolbar and choose one or both options.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 540px)" srcset="docs/popup.png">
+    <img src="docs/controls.png" width="792" alt="Tab Duck popup controls with a saved radio site playing at 10% of its usual volume">
+  </picture>
+</p>
 
 - **Duck this tab** covers all audio in the tab, even as you navigate. The selection lasts until you close the tab or restart Chrome.
 - **Always duck this site** asks for site access, then works automatically with compatible players, even after a restart. The scheme, host and port must match.
