@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tab Duck</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="tab-icon" viewBox="0 0 24 24">
+      <rect x="2.5" y="4" width="19" height="16" rx="3"/>
+      <path d="M3 9h18M7 6.5h2"/>
+    </symbol>
+    <symbol id="site-icon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/>
+      <ellipse cx="12" cy="12" rx="4.3" ry="9.5"/>
+      <path d="M3 12h18"/>
+    </symbol>
+  </svg>
+  <header>
+    <img id="logo" src="icons/standby-128.png" alt="" width="35" height="35">
+    <h1>Tab Duck</h1>
+    <span id="status" role="status"></span>
+    <input id="enabled" type="checkbox" role="switch" aria-label="Enable Tab Duck" disabled>
+  </header>
+  <main>
+    <section class="current" aria-label="Current tab">
+      <div class="page">
+        <svg aria-hidden="true"><use href="#tab-icon"/></svg>
+        <div>
+          <h2 id="title" dir="auto">Current tab</h2>
+          <div id="origin" class="truncate"></div>
+        </div>
+      </div>
+      <label><input type="checkbox" id="tab" disabled>Duck this tab</label>
+      <label><input type="checkbox" id="site" disabled>Always duck this site</label>
+      <p id="notice" role="status" hidden></p>
+    </section>
+    <section class="audio" aria-labelledby="audio-heading">
+      <div class="row">
+        <h2 id="audio-heading">Audio</h2>
+        <button id="reset" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/>
+          </svg>
+          Reset
+        </button>
+      </div>
+      <div class="setting">
+        <div class="row">
+          <label for="volume">Ducked volume</label>
+          <span id="db"></span><output for="volume"></output>
+        </div>
+        <input id="volume" type="range" disabled>
+      </div>
+      <div class="setting">
+        <div class="row"><label for="attack">Attack</label><output for="attack"></output></div>
+        <input id="attack" type="range" disabled>
+      </div>
+      <div class="setting">
+        <div class="row"><label for="release">Release</label><output for="release"></output></div>
+        <input id="release" type="range" disabled>
+      </div>
+    </section>
+    <section class="targets" aria-labelledby="targets-heading">
+      <h2 id="targets-heading">Targets <span id="count">0</span></h2>
+      <p id="empty">No tabs or sites selected.</p>
+      <ul id="list" aria-label="Selected tabs and registered sites"></ul>
+      <template id="item">
+        <li>
+          <svg aria-hidden="true"><use/></svg>
+          <span class="truncate" dir="auto"></span>
+          <button>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+        </li>
+      </template>
+    </section>
+  </main>
+</body>
+</html>

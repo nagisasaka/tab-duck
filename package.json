@@ -1,0 +1,12 @@
+{
+  "name": "tab-duck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automatic audio ducking for any browser tab.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "build": "python3 scripts/build.py"
+  }
+}

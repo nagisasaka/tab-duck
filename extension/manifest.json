@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Duck",
+  "description": "Automatic audio ducking for any browser tab. Lower background audio when another tab plays, then fade it back in.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "tabCapture", "offscreen", "scripting", "storage"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "incognito": "not_allowed",
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Duck · Standby",
+    "default_icon": {
+      "16": "icons/standby-16.png",
+      "24": "icons/standby-24.png",
+      "32": "icons/standby-32.png",
+      "48": "icons/standby-48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/standby-16.png",
+    "32": "icons/standby-32.png",
+    "48": "icons/standby-48.png",
+    "128": "icons/standby-128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'"
+  }
+}
