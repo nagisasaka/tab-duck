@@ -22,13 +22,19 @@ https://github.com/user-attachments/assets/31c32ba5-5313-4888-a3b7-17a2e0200d2f
 
 ## Install
 
-1. Download `tab-duck-1.0.0.zip` from [Releases](https://github.com/nagisasaka/tab-duck/releases/latest) and unzip it into a folder you’ll keep.
-2. In desktop Chrome 116 or later, open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and select the folder containing `manifest.json`. Pin Tab Duck to the toolbar.
+**[Add to Chrome — free](https://chromewebstore.google.com/detail/tab-duck/nncdlnbddjobnmghgliofojihcefnlgl)**
+
+Requires desktop Chrome 116 or later.
+
+### Install manually
+
+1. Download `tab-duck-*.zip` from [Releases](https://github.com/nagisasaka/tab-duck/releases/latest) and unzip it into a folder you’ll keep.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and select the folder containing `manifest.json`.
 
 ## How it works
 
-Open a tab you want to turn down, click the duck in the toolbar and choose one or both options.
+Pin Tab Duck to the toolbar from the puzzle-piece menu. Open a tab you want to turn down, click the duck and choose one or both options.
 
 <p align="center">
   <picture>
