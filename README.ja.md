@@ -22,13 +22,20 @@ https://github.com/user-attachments/assets/5018bed3-9b0e-40c6-a3d8-03bf21aad6ea
 
 ## インストール
 
-1. [Releases](https://github.com/nagisasaka/tab-duck/releases/latest) から `tab-duck-1.0.0.zip` をダウンロードし、任意のフォルダーに展開します。展開したフォルダーは残してください。
+**[Chrome に追加（無料）](https://chromewebstore.google.com/detail/tab-duck/nncdlnbddjobnmghgliofojihcefnlgl)**
+
+パソコン版 Chrome 116 以降が必要です。
+
+### このレポジトリからの手動インストール
+
+1. [Releases](https://github.com/nagisasaka/tab-duck/releases/latest) から `tab-duck-*.zip` をダウンロードし、任意のフォルダーに展開します。展開したフォルダーは残してください。
 2. パソコン版 Chrome 116 以降で `chrome://extensions` を開き、**デベロッパー モード**をオンにします。
-3. **パッケージ化されていない拡張機能を読み込む** をクリックし、`manifest.json` があるフォルダーを選びます。Tab Duck をツールバーに固定します。
+3. **パッケージ化されていない拡張機能を読み込む** をクリックし、`manifest.json` があるフォルダーを選びます。
+
 
 ## 使い方
 
-音量を下げたいタブを開き、ツールバーのアヒルをクリックします。次のどちらか、または両方を選びます。
+Tab Duck をツールバーに固定します。音量を下げたいタブを開き、ツールバーのアヒルをクリックします。次のどちらか、または両方を選びます。
 
 <p align="center">
   <picture>
